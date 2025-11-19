@@ -1,6 +1,6 @@
 import styles from './Rodape.module.css';
 
-function Footer() {
+function Rodape() {
     return (
         <footer className={styles.rodape}>
             <h2>© 2025 Matheus Dums. Todos os direitos reservados.</h2>
@@ -8,4 +8,4 @@ function Footer() {
     )
 }
 
-export default Footer;
+export default Rodape;
